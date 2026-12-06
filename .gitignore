@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+Input/*
+!Input/.gitkeep
+Output/*
+!Output/.gitkeep
+docs/screenshots/*
+!.gitkeep
+.gem15_downloads/
+*.part
+*.tmp.tif
+*.aux.xml
